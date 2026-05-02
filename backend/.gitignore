@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.local
+
+# build files
+dist/
+build/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# package lock files (optional, usually ignore nahi karte)
+# package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# uploaded/generated files
+uploads/
+temp/
